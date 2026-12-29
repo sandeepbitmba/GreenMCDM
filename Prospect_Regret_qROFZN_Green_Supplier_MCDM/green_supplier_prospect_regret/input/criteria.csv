@@ -1,0 +1,11 @@
+criterion_id,criterion,type,dimension
+C1,Environmental management certification,benefit,Environmental
+C2,Carbon emission intensity control,benefit,Environmental
+C3,Waste minimisation and recycling,benefit,Environmental
+C4,Renewable energy utilisation,benefit,Environmental
+C5,Green packaging and materials,benefit,Environmental
+C6,Product quality and defect rate,benefit,Operational
+C7,Delivery reliability,benefit,Operational
+C8,Total procurement cost,cost,Economic
+C9,Technology and process capability,benefit,Operational
+C10,Regulatory and social compliance,benefit,Social

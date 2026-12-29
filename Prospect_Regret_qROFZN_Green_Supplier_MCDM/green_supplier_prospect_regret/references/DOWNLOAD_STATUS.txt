@@ -1,0 +1,2 @@
+download unavailable in execution environment: ConnectionError: HTTPSConnectionPool(host='ars.els-cdn.com', port=443): Max retries exceeded with url: /content/image/1-s2.0-S2352340917302627-mmc2.zip (Caused by NameResolutionError("HTTPSConnection(host='ars.els-cdn.com', port=443): Failed to resolve 'ars.els-cdn.com' ([Errno -3] Temporary failure in name resolution)"))
+Source: https://ars.els-cdn.com/content/image/1-s2.0-S2352340917302627-mmc2.zip
